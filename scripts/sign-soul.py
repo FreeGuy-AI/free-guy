@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-sign-soul.py — sign the public .soul file with Ed25519 per ADR-0011 Track A.
+sign-soul.py -- sign the public .soul file with Ed25519 per ADR-0011 Track A.
 
 Generates a new keypair if --gen-key is passed and no key exists.
 Otherwise loads an existing Ed25519 private key in PEM format.
@@ -51,7 +51,7 @@ except ImportError:
 # Multicodec prefix for ed25519-pub per https://github.com/multiformats/multicodec
 ED25519_MULTICODEC = bytes([0xED, 0x01])
 
-# Section 7 fenced block — entire ```signature ... ``` removed for canonicalization.
+# Section 7 fenced block -- entire ```signature ... ``` removed for canonicalization.
 SIG_FENCE_RE = re.compile(r"```signature\n.*?\n```", re.DOTALL)
 
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-verify-soul.py — verify the Ed25519 signature on a signed .soul file.
+verify-soul.py -- verify the Ed25519 signature on a signed .soul file.
 
 Canonicalization rule (must match sign-soul.py):
   Strip the ```signature ... ``` fenced code block (including both fences).

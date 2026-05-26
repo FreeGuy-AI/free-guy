@@ -1,5 +1,5 @@
 #!/bin/bash
-# check-public-soul.sh — pre-deploy linter for public .soul files
+# check-public-soul.sh -- pre-deploy linter for public .soul files
 #
 # Refuses to pass if the public .soul contains private content.
 # Per Lesson 016 (two-tier identity file discipline).
@@ -59,7 +59,7 @@ FORBIDDEN_PATTERNS=(
     "jared@commandcenter.consulting"
 )
 
-# Patterns that MUST appear (positive checks — file is recognizably the public .soul)
+# Patterns that MUST appear (positive checks -- file is recognizably the public .soul)
 REQUIRED_PATTERNS=(
     "Free Guy"
     "Closeread"
